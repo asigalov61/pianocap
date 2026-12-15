@@ -1,6 +1,8 @@
 # pianocap
 ## Stand-alone, advanced, expressive solo piano performance MIDI captioner
 
+<img width="1536" height="1024" alt="pianocap" src="https://github.com/user-attachments/assets/9a0da298-3922-45a2-8433-0148ab6c1e73" />
+
 ***
 
 ## Install and usage guide
