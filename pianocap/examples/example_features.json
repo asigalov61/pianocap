@@ -1,0 +1,2271 @@
+{
+  "schema_version": "1.2.0",
+  "source": {
+    "smf_format": 1,
+    "ticks_per_quarter": 480,
+    "track_count": 3,
+    "selected_note_tracks": [
+      2,
+      3
+    ],
+    "channels": [
+      0
+    ],
+    "programs_by_channel": {
+      "0": [
+        0
+      ]
+    },
+    "notes": 534,
+    "discarded": {},
+    "warnings": []
+  },
+  "timing": {
+    "first_attack_file_seconds": 0.0,
+    "key_span_seconds": 122.71197,
+    "sounding_span_seconds": 123.90878,
+    "quarter_span": 146.9792,
+    "meter_at_start": "4/4",
+    "meter_map": [
+      {
+        "tick": 0,
+        "at": 0.0,
+        "meter": "4/4"
+      }
+    ],
+    "key_signature_map": [
+      {
+        "tick": 0,
+        "at": 0.0,
+        "signature": "D minor",
+        "fifths": -1,
+        "mode": "minor"
+      }
+    ],
+    "signature_at_start": "D minor",
+    "tempo_map": [
+      {
+        "tick": 0,
+        "at": 0.0,
+        "microseconds_per_quarter": 833333,
+        "quarter_bpm": 72.0
+      },
+      {
+        "tick": 1920,
+        "at": 3.3333,
+        "microseconds_per_quarter": 810811,
+        "quarter_bpm": 74.0
+      },
+      {
+        "tick": 3840,
+        "at": 6.5766,
+        "microseconds_per_quarter": 789474,
+        "quarter_bpm": 76.0
+      },
+      {
+        "tick": 7680,
+        "at": 12.8924,
+        "microseconds_per_quarter": 810811,
+        "quarter_bpm": 74.0
+      },
+      {
+        "tick": 9600,
+        "at": 16.1356,
+        "microseconds_per_quarter": 800000,
+        "quarter_bpm": 75.0
+      },
+      {
+        "tick": 11520,
+        "at": 19.3356,
+        "microseconds_per_quarter": 869565,
+        "quarter_bpm": 69.0
+      },
+      {
+        "tick": 13440,
+        "at": 22.8139,
+        "microseconds_per_quarter": 937500,
+        "quarter_bpm": 64.0
+      },
+      {
+        "tick": 15360,
+        "at": 26.5639,
+        "microseconds_per_quarter": 833333,
+        "quarter_bpm": 72.0
+      },
+      {
+        "tick": 17280,
+        "at": 29.8972,
+        "microseconds_per_quarter": 821918,
+        "quarter_bpm": 73.0
+      },
+      {
+        "tick": 19200,
+        "at": 33.1849,
+        "microseconds_per_quarter": 800000,
+        "quarter_bpm": 75.0
+      },
+      {
+        "tick": 21120,
+        "at": 36.3849,
+        "microseconds_per_quarter": 779221,
+        "quarter_bpm": 77.0
+      },
+      {
+        "tick": 23040,
+        "at": 39.5018,
+        "microseconds_per_quarter": 750000,
+        "quarter_bpm": 80.0
+      },
+      {
+        "tick": 24960,
+        "at": 42.5018,
+        "microseconds_per_quarter": 731707,
+        "quarter_bpm": 82.0
+      },
+      {
+        "tick": 26880,
+        "at": 45.4286,
+        "microseconds_per_quarter": 759494,
+        "quarter_bpm": 79.0
+      },
+      {
+        "tick": 28800,
+        "at": 48.4666,
+        "microseconds_per_quarter": 857143,
+        "quarter_bpm": 70.0
+      },
+      {
+        "tick": 30720,
+        "at": 51.8951,
+        "microseconds_per_quarter": 769231,
+        "quarter_bpm": 78.0
+      },
+      {
+        "tick": 32640,
+        "at": 54.9721,
+        "microseconds_per_quarter": 750000,
+        "quarter_bpm": 80.0
+      },
+      {
+        "tick": 34560,
+        "at": 57.9721,
+        "microseconds_per_quarter": 731707,
+        "quarter_bpm": 82.0
+      },
+      {
+        "tick": 36480,
+        "at": 60.8989,
+        "microseconds_per_quarter": 714286,
+        "quarter_bpm": 84.0
+      },
+      {
+        "tick": 38400,
+        "at": 63.756,
+        "microseconds_per_quarter": 697674,
+        "quarter_bpm": 86.0
+      },
+      {
+        "tick": 40320,
+        "at": 66.5467,
+        "microseconds_per_quarter": 681818,
+        "quarter_bpm": 88.0
+      },
+      {
+        "tick": 42240,
+        "at": 69.274,
+        "microseconds_per_quarter": 731707,
+        "quarter_bpm": 82.0
+      },
+      {
+        "tick": 44160,
+        "at": 72.2008,
+        "microseconds_per_quarter": 895522,
+        "quarter_bpm": 67.0
+      },
+      {
+        "tick": 46080,
+        "at": 75.7829,
+        "microseconds_per_quarter": 810811,
+        "quarter_bpm": 74.0
+      },
+      {
+        "tick": 48000,
+        "at": 79.0262,
+        "microseconds_per_quarter": 789474,
+        "quarter_bpm": 76.0
+      },
+      {
+        "tick": 49920,
+        "at": 82.1841,
+        "microseconds_per_quarter": 769231,
+        "quarter_bpm": 78.0
+      },
+      {
+        "tick": 51840,
+        "at": 85.261,
+        "microseconds_per_quarter": 750000,
+        "quarter_bpm": 80.0
+      },
+      {
+        "tick": 53760,
+        "at": 88.261,
+        "microseconds_per_quarter": 759494,
+        "quarter_bpm": 79.0
+      },
+      {
+        "tick": 55680,
+        "at": 91.299,
+        "microseconds_per_quarter": 800000,
+        "quarter_bpm": 75.0
+      },
+      {
+        "tick": 57600,
+        "at": 94.499,
+        "microseconds_per_quarter": 845070,
+        "quarter_bpm": 71.0
+      },
+      {
+        "tick": 59520,
+        "at": 97.8792,
+        "microseconds_per_quarter": 937500,
+        "quarter_bpm": 64.0
+      },
+      {
+        "tick": 61440,
+        "at": 101.6292,
+        "microseconds_per_quarter": 952381,
+        "quarter_bpm": 63.0
+      },
+      {
+        "tick": 63360,
+        "at": 105.4388,
+        "microseconds_per_quarter": 1000000,
+        "quarter_bpm": 60.0
+      },
+      {
+        "tick": 65280,
+        "at": 109.4388,
+        "microseconds_per_quarter": 1090909,
+        "quarter_bpm": 55.0
+      },
+      {
+        "tick": 67200,
+        "at": 113.8024,
+        "microseconds_per_quarter": 1276596,
+        "quarter_bpm": 47.0
+      }
+    ],
+    "tempo_default_at_start": false,
+    "initial_quarter_bpm": 72.0,
+    "last_quarter_bpm": 47.0,
+    "min_quarter_bpm": 47.0,
+    "max_quarter_bpm": 88.0,
+    "mean_quarter_bpm": 71.865,
+    "tempo_changes": 34,
+    "constant_meter_bar_equivalents": 36.745
+  },
+  "tonality": {
+    "estimated_key": "D minor",
+    "support": "strong",
+    "ranking_margin": 0.4722,
+    "best_candidates": [
+      {
+        "key": "D minor",
+        "profile_correlation": 0.9324,
+        "contextual_score": 1.1675
+      },
+      {
+        "key": "D major",
+        "profile_correlation": 0.5402,
+        "contextual_score": 0.6953
+      },
+      {
+        "key": "F major",
+        "profile_correlation": 0.5937,
+        "contextual_score": 0.6581
+      },
+      {
+        "key": "A minor",
+        "profile_correlation": 0.4722,
+        "contextual_score": 0.6357
+      }
+    ],
+    "reference_key": "D minor",
+    "reference_source": "estimate",
+    "tonic": "D",
+    "mode": "minor",
+    "pitch_class_counts": {
+      "D": 110,
+      "A": 90,
+      "F": 73,
+      "E": 64,
+      "G": 59,
+      "B♭": 54,
+      "C": 43,
+      "C♯": 40,
+      "F♯": 1
+    },
+    "diatonic_note_pct": 92.32,
+    "chromatic_note_counts": {
+      "C♯": 40,
+      "F♯": 1
+    },
+    "relative_key": "F major",
+    "raised_seventh": "C♯",
+    "raised_seventh_count": 40
+  },
+  "register": {
+    "low": "A0",
+    "high": "G6",
+    "low_midi": 21,
+    "high_midi": 91,
+    "first_low_at": 85.266,
+    "first_high_at": 71.471,
+    "span_semitones": 70,
+    "distinct_pitches": 44,
+    "frequent_pitches": {
+      "A2": 41,
+      "D3": 41,
+      "G2": 32,
+      "E5": 29,
+      "D2": 27,
+      "D5": 27
+    },
+    "below_C3_pct": 39.51,
+    "C3_through_B4_pct": 31.84,
+    "C5_and_above_pct": 28.65
+  },
+  "opening": {
+    "attack": [
+      "D2",
+      "A2",
+      "D3",
+      "F3",
+      "F5"
+    ],
+    "chord": {
+      "root": "D",
+      "quality": "minor",
+      "symbol": "Dm",
+      "bass": "D",
+      "voicing": "Dm",
+      "bass_chord_index": 0,
+      "pitch_classes": [
+        "D",
+        "F",
+        "A"
+      ],
+      "other_readings": []
+    },
+    "bass": "D2",
+    "top": "F5",
+    "span_semitones": 39
+  },
+  "harmony": {
+    "matched_groups": 49,
+    "matched_pct": 15.86,
+    "relative_triad": "F",
+    "relative_triad_observations": 4,
+    "source_counts": {
+      "attack": 14,
+      "held keys": 35
+    },
+    "frequent_sonorities": {
+      "Dm": 13,
+      "Gm": 7,
+      "A7": 6,
+      "A": 5,
+      "Dm(add9)": 4,
+      "F": 4,
+      "B♭": 3,
+      "Gm(add9)": 2,
+      "D": 2,
+      "B♭add9": 1,
+      "B♭maj7": 1,
+      "Fmaj7": 1
+    },
+    "qualities": {
+      "minor": 20,
+      "major": 14,
+      "minor added ninth": 6,
+      "dominant seventh": 6,
+      "major seventh": 2,
+      "added ninth": 1
+    },
+    "non_root_bass_pct": 0.0,
+    "neighboring_changes": 26,
+    "shared_pitch_class_pct": 100.0,
+    "frequent_changes": {
+      "Dm–Dm(add9)": 4,
+      "Dm(add9)–Dm": 4,
+      "Gm–Gm(add9)": 2,
+      "Gm(add9)–Gm": 2,
+      "Gm–A7": 2,
+      "A7–Dm": 2
+    },
+    "recurring_three_chord_patterns": {
+      "Dm–Dm(add9)–Dm": 4,
+      "Gm–Gm(add9)–Gm": 2,
+      "Gm(add9)–Gm–A7": 2,
+      "Gm–A7–Dm": 2,
+      "A7–Dm–Dm(add9)": 2
+    },
+    "dominant_resolutions": {
+      "A7–Dm": 2
+    },
+    "tonic_triad_observations": 13,
+    "broken_triad_figures": 9,
+    "broken_example": {
+      "at": 52.097,
+      "symbol": "Gm",
+      "notes": [
+        "D2",
+        "G2",
+        "B♭2",
+        "D3"
+      ]
+    },
+    "first_matches": [
+      {
+        "index": 0,
+        "at": 0.0,
+        "source": "attack",
+        "root": "D",
+        "quality": "minor",
+        "symbol": "Dm",
+        "bass": "D",
+        "voicing": "Dm",
+        "bass_chord_index": 0,
+        "pitch_classes": [
+          "D",
+          "F",
+          "A"
+        ],
+        "other_readings": []
+      },
+      {
+        "index": 1,
+        "at": 1.26,
+        "source": "held keys",
+        "root": "D",
+        "quality": "minor added ninth",
+        "symbol": "Dm(add9)",
+        "bass": "D",
+        "voicing": "Dm(add9)",
+        "bass_chord_index": 0,
+        "pitch_classes": [
+          "D",
+          "E",
+          "F",
+          "A"
+        ],
+        "other_readings": []
+      },
+      {
+        "index": 2,
+        "at": 1.67,
+        "source": "held keys",
+        "root": "D",
+        "quality": "minor",
+        "symbol": "Dm",
+        "bass": "D",
+        "voicing": "Dm",
+        "bass_chord_index": 0,
+        "pitch_classes": [
+          "D",
+          "F",
+          "A"
+        ],
+        "other_readings": []
+      },
+      {
+        "index": 3,
+        "at": 2.509,
+        "source": "held keys",
+        "root": "D",
+        "quality": "minor",
+        "symbol": "Dm",
+        "bass": "D",
+        "voicing": "Dm",
+        "bass_chord_index": 0,
+        "pitch_classes": [
+          "D",
+          "F",
+          "A"
+        ],
+        "other_readings": []
+      }
+    ],
+    "last_matches": [
+      {
+        "index": 305,
+        "at": 111.091,
+        "source": "held keys",
+        "root": "D",
+        "quality": "minor added ninth",
+        "symbol": "Dm(add9)",
+        "bass": "D",
+        "voicing": "Dm(add9)",
+        "bass_chord_index": 0,
+        "pitch_classes": [
+          "D",
+          "E",
+          "F",
+          "A"
+        ],
+        "other_readings": []
+      },
+      {
+        "index": 306,
+        "at": 111.634,
+        "source": "held keys",
+        "root": "D",
+        "quality": "minor",
+        "symbol": "Dm",
+        "bass": "D",
+        "voicing": "Dm",
+        "bass_chord_index": 0,
+        "pitch_classes": [
+          "D",
+          "F",
+          "A"
+        ],
+        "other_readings": []
+      },
+      {
+        "index": 307,
+        "at": 113.802,
+        "source": "attack",
+        "root": "D",
+        "quality": "major",
+        "symbol": "D",
+        "bass": "D",
+        "voicing": "D",
+        "bass_chord_index": 0,
+        "pitch_classes": [
+          "D",
+          "F♯",
+          "A"
+        ],
+        "other_readings": []
+      },
+      {
+        "index": 308,
+        "at": 113.842,
+        "source": "held keys",
+        "root": "D",
+        "quality": "major",
+        "symbol": "D",
+        "bass": "D",
+        "voicing": "D",
+        "bass_chord_index": 0,
+        "pitch_classes": [
+          "D",
+          "F♯",
+          "A"
+        ],
+        "other_readings": []
+      }
+    ]
+  },
+  "lines": {
+    "upper": {
+      "events": 171,
+      "low": "E2",
+      "high": "G6",
+      "opening": [
+        "F5",
+        "E5",
+        "D5",
+        "A4",
+        "C5",
+        "D5",
+        "C5",
+        "B♭4"
+      ],
+      "closing": [
+        "C♯5",
+        "F5",
+        "E5",
+        "D5",
+        "F♯5",
+        "D6"
+      ],
+      "opening_contour": "descending",
+      "interval_counts_semitones": {
+        "1": 31,
+        "17": 1,
+        "2": 36,
+        "21": 2,
+        "29": 1,
+        "3": 33,
+        "36": 1,
+        "37": 1,
+        "4": 29,
+        "5": 18,
+        "6": 6,
+        "7": 10,
+        "8": 1
+      },
+      "step_pct": 39.41,
+      "reiteration_pct": 0.0,
+      "leaps_7_or_more_pct": 10.0,
+      "ascending_pct": 42.35,
+      "descending_pct": 57.65,
+      "median_velocity": 69,
+      "longest_runs": {},
+      "repeated": null,
+      "rapid_alternation": null,
+      "overlap_pct": 0.59,
+      "close_release_pct": 60.0,
+      "separated_pct": 39.41,
+      "release_to_attack_ms": {
+        "min": -8851.1,
+        "p10": 16.3,
+        "median": 23.7,
+        "mean": -20.1,
+        "p90": 31.0,
+        "max": 686.5
+      }
+    },
+    "lower": {
+      "events": 271,
+      "low": "A0",
+      "high": "C♯5",
+      "opening": [
+        "D2",
+        "C5",
+        "B♭1",
+        "F4",
+        "G1",
+        "B♭4",
+        "A1",
+        "C♯5"
+      ],
+      "closing": [
+        "G1",
+        "B♭4",
+        "A1",
+        "C♯5",
+        "D2",
+        "D1"
+      ],
+      "opening_contour": "changing direction",
+      "interval_counts_semitones": {
+        "0": 2,
+        "10": 1,
+        "11": 2,
+        "12": 3,
+        "13": 1,
+        "14": 2,
+        "19": 3,
+        "2": 2,
+        "22": 3,
+        "23": 2,
+        "24": 8,
+        "25": 1,
+        "3": 65,
+        "31": 2,
+        "34": 3,
+        "35": 3,
+        "37": 2,
+        "38": 1,
+        "39": 3,
+        "4": 46,
+        "40": 3,
+        "43": 2,
+        "5": 65,
+        "6": 10,
+        "7": 35
+      },
+      "step_pct": 0.74,
+      "reiteration_pct": 0.74,
+      "leaps_7_or_more_pct": 29.63,
+      "ascending_pct": 54.44,
+      "descending_pct": 44.81,
+      "median_velocity": 59,
+      "longest_runs": {
+        "wide_steps": {
+          "at": 51.9,
+          "length": 5,
+          "start": "G1",
+          "end": "D3",
+          "direction": "ascending",
+          "seconds": 0.769
+        }
+      },
+      "repeated": null,
+      "rapid_alternation": null,
+      "overlap_pct": 0.0,
+      "close_release_pct": 46.3,
+      "separated_pct": 53.7,
+      "release_to_attack_ms": {
+        "min": 9.1,
+        "p10": 14.5,
+        "median": 28.0,
+        "mean": 35.8,
+        "p90": 46.9,
+        "max": 636.4
+      }
+    },
+    "returning_figure": {
+      "first_at": 0.007,
+      "first_end": 5.773,
+      "return_end": 81.404,
+      "return_at": 75.788,
+      "length": 9,
+      "first_notes": [
+        "F5",
+        "E5",
+        "D5",
+        "A4",
+        "C5",
+        "D5",
+        "C5",
+        "B♭4",
+        "A4"
+      ],
+      "return_notes": [
+        "F5",
+        "E5",
+        "D5",
+        "A4",
+        "C5",
+        "D5",
+        "C5",
+        "B♭4",
+        "A4"
+      ],
+      "transposition_semitones": 0,
+      "duration_ratio": 0.974,
+      "velocity_difference": 22.3,
+      "first_entries": 9,
+      "first_bass_octaves": 2,
+      "first_top_octaves": 0,
+      "return_entries": 15,
+      "return_bass_octaves": 4,
+      "return_top_octaves": 4
+    }
+  },
+  "rhythm": {
+    "attack_groups": 309,
+    "attacks_per_second": 2.518,
+    "notes_per_second": 4.352,
+    "ioi_seconds": {
+      "min": 0.03989,
+      "p10": 0.17579,
+      "median": 0.37657,
+      "mean": 0.36962,
+      "p90": 0.4707,
+      "max": 2.16818
+    },
+    "key_duration_seconds": {
+      "min": 0.153,
+      "p10": 0.165,
+      "median": 0.362,
+      "mean": 0.771,
+      "p90": 1.45,
+      "max": 8.91
+    },
+    "key_duration_quarters": {
+      "min": 0.225,
+      "p10": 0.225,
+      "median": 0.458,
+      "mean": 0.885,
+      "p90": 1.471,
+      "max": 6.979
+    },
+    "near_grid_pct": {
+      "straight_sixteenths_file": 99.68,
+      "straight_sixteenths_opening": 99.68,
+      "triplet_sixteenths_file": 78.96,
+      "triplet_sixteenths_opening": 78.96,
+      "straight_32nds_file": 99.68,
+      "straight_32nds_opening": 99.68
+    },
+    "grid_supported": true,
+    "quarter_based_spacing_counts": {
+      "eighth": 157,
+      "sixteenth": 128,
+      "dotted quarter": 11,
+      "quarter": 9,
+      "half": 2,
+      "other": 1
+    },
+    "early_median_ioi": 0.4239,
+    "late_median_ioi": 0.4658,
+    "meter_grid": {
+      "beat_quarters": 1.0,
+      "on_beat": 129,
+      "off_beat": 180,
+      "off_beat_sustained_across_next_beat": 0
+    }
+  },
+  "texture": {
+    "group_tolerance_ms": 38.0,
+    "distinct_keys_per_attack": {
+      "1": 182,
+      "2": 61,
+      "3": 46,
+      "4": 8,
+      "5": 12
+    },
+    "single_pct": 58.9,
+    "multiple_pct": 41.1,
+    "three_or_more_pct": 21.36,
+    "max_simultaneous_group": 5,
+    "multi_key_span_semitones": {
+      "min": 5,
+      "p10": 22.6,
+      "median": 36,
+      "mean": 34.016,
+      "p90": 51.0,
+      "max": 60
+    },
+    "widest_attack": {
+      "at": 59.44,
+      "low": "F1",
+      "high": "F6"
+    },
+    "within_group_spread_ms": {
+      "min": 0.0,
+      "p10": 1.65,
+      "median": 6.94,
+      "mean": 7.51,
+      "p90": 12.63,
+      "max": 31.91
+    },
+    "ascending_spreads": 1,
+    "descending_spreads": 0,
+    "octave_groups": 64,
+    "bass_octave_groups": 24,
+    "top_thirds": 0,
+    "top_sixths": 0,
+    "adjacent_intervals_semitones": {
+      "12": 69,
+      "24": 27,
+      "7": 12,
+      "5": 11,
+      "27": 11,
+      "19": 11,
+      "23": 10,
+      "36": 9,
+      "3": 8,
+      "31": 8,
+      "39": 7,
+      "40": 7,
+      "26": 5,
+      "28": 5,
+      "4": 3,
+      "22": 3,
+      "43": 3,
+      "6": 2,
+      "15": 2,
+      "25": 2,
+      "35": 2,
+      "16": 2,
+      "33": 1,
+      "48": 1,
+      "30": 1,
+      "8": 1,
+      "21": 1,
+      "9": 1
+    },
+    "outer_motion": {
+      "contrary": 26,
+      "similar": 13,
+      "parallel": 6
+    },
+    "held_upper": {
+      "instances": 34,
+      "example": {
+        "pitch": "B♭5",
+        "at": 51.903,
+        "held_seconds": 1.131,
+        "intervening_groups": 5
+      }
+    },
+    "held_bass": {
+      "instances": 11,
+      "example": {
+        "pitch": "D2",
+        "at": 0.0,
+        "held_seconds": 2.847,
+        "intervening_groups": 3
+      }
+    },
+    "low_high_middle_high_groups": 0,
+    "low_high_middle_high_example": null,
+    "physical_keys": {
+      "peak": 7,
+      "mean": 3.35,
+      "monophonic_pct": 6.72,
+      "silent_pct": 3.17,
+      "gaps_over_0_4s": 2,
+      "longest_gaps": [
+        {
+          "at": 113.166,
+          "seconds": 0.636
+        },
+        {
+          "at": 26.017,
+          "seconds": 0.547
+        },
+        {
+          "at": 101.121,
+          "seconds": 0.047
+        },
+        {
+          "at": 51.854,
+          "seconds": 0.046
+        },
+        {
+          "at": 51.424,
+          "seconds": 0.045
+        }
+      ]
+    },
+    "with_sustain": {
+      "peak": 15,
+      "mean": 6.84,
+      "monophonic_pct": 1.35,
+      "silent_pct": 0.76,
+      "gaps_over_0_4s": 0,
+      "longest_gaps": [
+        {
+          "at": 113.643,
+          "seconds": 0.159
+        },
+        {
+          "at": 26.427,
+          "seconds": 0.137
+        },
+        {
+          "at": 51.854,
+          "seconds": 0.046
+        },
+        {
+          "at": 101.59,
+          "seconds": 0.039
+        },
+        {
+          "at": 42.481,
+          "seconds": 0.028
+        }
+      ]
+    }
+  },
+  "dynamics": {
+    "velocity": {
+      "min": 33,
+      "p10": 44.0,
+      "median": 63.0,
+      "mean": 64.09,
+      "p90": 84.0,
+      "max": 107
+    },
+    "distinct_velocities": 73,
+    "strongest_attack": {
+      "at": 69.282,
+      "pitch": "C♯6",
+      "velocity": 107
+    },
+    "top_minus_bottom_velocity": {
+      "min": 2,
+      "p10": 11.0,
+      "median": 17,
+      "mean": 16.7,
+      "p90": 21.4,
+      "max": 24
+    }
+  },
+  "gestures": {
+    "crescendo": {
+      "start": 49.085,
+      "end": 73.627,
+      "from_velocity": 60.9,
+      "to_velocity": 87.4,
+      "change": 26.5,
+      "windows": 4
+    },
+    "diminuendo": {
+      "start": 67.492,
+      "end": 104.305,
+      "from_velocity": 87.4,
+      "to_velocity": 42.9,
+      "change": 44.5,
+      "windows": 6
+    },
+    "bass_entries_below_C4": [
+      "D2",
+      "B♭1",
+      "G1",
+      "A1",
+      "D2",
+      "F1"
+    ],
+    "first_low_entry_at": 0.0,
+    "bass_descent": null,
+    "bass_pedal_candidate": null,
+    "bass_repetition": null
+  },
+  "pedals": {
+    "sustain": {
+      "controller": 64,
+      "events": 72,
+      "down_threshold": 64,
+      "distinct_values": 2,
+      "intermediate_values": 36,
+      "down_spans": 36,
+      "coverage_pct": 95.71,
+      "span_seconds": {
+        "min": 2.602,
+        "p10": 2.793,
+        "median": 3.053,
+        "mean": 3.262,
+        "p90": 3.607,
+        "max": 8.862
+      },
+      "unreleased_channels": [],
+      "down_spans_by_channel": {
+        "0": 36
+      },
+      "extended_notes": 473,
+      "extended_pct": 88.58,
+      "added_seconds": {
+        "min": 0.083,
+        "p10": 0.279,
+        "median": 0.69,
+        "mean": 0.922,
+        "p90": 1.862,
+        "max": 3.184
+      }
+    },
+    "sostenuto": {
+      "controller": 66,
+      "events": 0,
+      "down_threshold": 64,
+      "distinct_values": 0,
+      "intermediate_values": 0,
+      "down_spans": 0,
+      "coverage_pct": 0.0,
+      "span_seconds": {},
+      "unreleased_channels": [],
+      "down_spans_by_channel": {
+        "0": 0
+      }
+    },
+    "soft": {
+      "controller": 67,
+      "events": 3,
+      "down_threshold": 64,
+      "distinct_values": 2,
+      "intermediate_values": 2,
+      "down_spans": 2,
+      "coverage_pct": 41.88,
+      "span_seconds": {
+        "min": 24.833,
+        "p10": 25.006,
+        "median": 25.698,
+        "mean": 25.698,
+        "p90": 26.391,
+        "max": 26.564
+      },
+      "unreleased_channels": [
+        0
+      ],
+      "down_spans_by_channel": {
+        "0": 2
+      }
+    }
+  },
+  "form": {
+    "thirds": [
+      {
+        "start": 0.0,
+        "end": 40.904,
+        "notes": 128,
+        "attack_groups": 74,
+        "groups_per_second": 1.809,
+        "notes_per_second": 3.129,
+        "low": "F1",
+        "high": "G5",
+        "span_semitones": 50,
+        "median_pitch": 53.0,
+        "mean_velocity": 55.4,
+        "median_key_seconds": 0.392,
+        "multi_key_pct": 40.54
+      },
+      {
+        "start": 40.904,
+        "end": 81.808,
+        "notes": 280,
+        "attack_groups": 172,
+        "groups_per_second": 4.205,
+        "notes_per_second": 6.845,
+        "low": "B♭0",
+        "high": "G6",
+        "span_semitones": 69,
+        "median_pitch": 50.0,
+        "mean_velocity": 73.3,
+        "median_key_seconds": 0.328,
+        "multi_key_pct": 37.21
+      },
+      {
+        "start": 81.808,
+        "end": 122.712,
+        "notes": 126,
+        "attack_groups": 63,
+        "groups_per_second": 1.54,
+        "notes_per_second": 3.08,
+        "low": "A0",
+        "high": "D6",
+        "span_semitones": 65,
+        "median_pitch": 50.0,
+        "mean_velocity": 52.4,
+        "median_key_seconds": 0.432,
+        "multi_key_pct": 52.38
+      }
+    ],
+    "windows": [
+      {
+        "start": 0.0,
+        "end": 6.136,
+        "notes": 17,
+        "attack_groups": 9,
+        "groups_per_second": 1.467,
+        "notes_per_second": 2.771,
+        "low": "B♭1",
+        "high": "F5",
+        "span_semitones": 43,
+        "median_pitch": 69,
+        "mean_velocity": 47.6,
+        "median_key_seconds": 1.226,
+        "multi_key_pct": 22.22
+      },
+      {
+        "start": 6.136,
+        "end": 12.271,
+        "notes": 18,
+        "attack_groups": 10,
+        "groups_per_second": 1.63,
+        "notes_per_second": 2.934,
+        "low": "G1",
+        "high": "G5",
+        "span_semitones": 48,
+        "median_pitch": 66.0,
+        "mean_velocity": 57.5,
+        "median_key_seconds": 1.161,
+        "multi_key_pct": 20.0
+      },
+      {
+        "start": 12.271,
+        "end": 18.407,
+        "notes": 17,
+        "attack_groups": 9,
+        "groups_per_second": 1.467,
+        "notes_per_second": 2.771,
+        "low": "F1",
+        "high": "F5",
+        "span_semitones": 48,
+        "median_pitch": 69,
+        "mean_velocity": 62.6,
+        "median_key_seconds": 1.193,
+        "multi_key_pct": 22.22
+      },
+      {
+        "start": 18.407,
+        "end": 24.542,
+        "notes": 17,
+        "attack_groups": 9,
+        "groups_per_second": 1.467,
+        "notes_per_second": 2.771,
+        "low": "A1",
+        "high": "F5",
+        "span_semitones": 44,
+        "median_pitch": 69,
+        "mean_velocity": 54.7,
+        "median_key_seconds": 1.379,
+        "multi_key_pct": 22.22
+      },
+      {
+        "start": 24.542,
+        "end": 30.678,
+        "notes": 17,
+        "attack_groups": 11,
+        "groups_per_second": 1.793,
+        "notes_per_second": 2.771,
+        "low": "B♭1",
+        "high": "F5",
+        "span_semitones": 43,
+        "median_pitch": 53,
+        "mean_velocity": 49.6,
+        "median_key_seconds": 0.375,
+        "multi_key_pct": 54.55
+      },
+      {
+        "start": 30.678,
+        "end": 36.814,
+        "notes": 26,
+        "attack_groups": 16,
+        "groups_per_second": 2.608,
+        "notes_per_second": 4.238,
+        "low": "G1",
+        "high": "D5",
+        "span_semitones": 43,
+        "median_pitch": 46.0,
+        "mean_velocity": 55.0,
+        "median_key_seconds": 0.37,
+        "multi_key_pct": 62.5
+      },
+      {
+        "start": 36.814,
+        "end": 42.949,
+        "notes": 26,
+        "attack_groups": 16,
+        "groups_per_second": 2.608,
+        "notes_per_second": 4.238,
+        "low": "F1",
+        "high": "G5",
+        "span_semitones": 50,
+        "median_pitch": 50.0,
+        "mean_velocity": 61.8,
+        "median_key_seconds": 0.351,
+        "multi_key_pct": 62.5
+      },
+      {
+        "start": 42.949,
+        "end": 49.085,
+        "notes": 26,
+        "attack_groups": 16,
+        "groups_per_second": 2.608,
+        "notes_per_second": 4.238,
+        "low": "A1",
+        "high": "F5",
+        "span_semitones": 44,
+        "median_pitch": 45.0,
+        "mean_velocity": 68.1,
+        "median_key_seconds": 0.342,
+        "multi_key_pct": 62.5
+      },
+      {
+        "start": 49.085,
+        "end": 55.22,
+        "notes": 38,
+        "attack_groups": 24,
+        "groups_per_second": 3.912,
+        "notes_per_second": 6.193,
+        "low": "G1",
+        "high": "E6",
+        "span_semitones": 57,
+        "median_pitch": 50.0,
+        "mean_velocity": 60.9,
+        "median_key_seconds": 0.353,
+        "multi_key_pct": 33.33
+      },
+      {
+        "start": 55.22,
+        "end": 61.356,
+        "notes": 53,
+        "attack_groups": 33,
+        "groups_per_second": 5.378,
+        "notes_per_second": 8.638,
+        "low": "F1",
+        "high": "F6",
+        "span_semitones": 60,
+        "median_pitch": 48,
+        "mean_velocity": 68.7,
+        "median_key_seconds": 0.169,
+        "multi_key_pct": 30.3
+      },
+      {
+        "start": 61.356,
+        "end": 67.492,
+        "notes": 55,
+        "attack_groups": 35,
+        "groups_per_second": 5.704,
+        "notes_per_second": 8.964,
+        "low": "G1",
+        "high": "F6",
+        "span_semitones": 58,
+        "median_pitch": 50,
+        "mean_velocity": 80.1,
+        "median_key_seconds": 0.161,
+        "multi_key_pct": 28.57
+      },
+      {
+        "start": 67.492,
+        "end": 73.627,
+        "notes": 55,
+        "attack_groups": 33,
+        "groups_per_second": 5.378,
+        "notes_per_second": 8.964,
+        "low": "A1",
+        "high": "G6",
+        "span_semitones": 58,
+        "median_pitch": 52,
+        "mean_velocity": 87.4,
+        "median_key_seconds": 0.201,
+        "multi_key_pct": 33.33
+      },
+      {
+        "start": 73.627,
+        "end": 79.763,
+        "notes": 32,
+        "attack_groups": 19,
+        "groups_per_second": 3.097,
+        "notes_per_second": 5.215,
+        "low": "B♭0",
+        "high": "A5",
+        "span_semitones": 59,
+        "median_pitch": 50.0,
+        "mean_velocity": 70.2,
+        "median_key_seconds": 0.365,
+        "multi_key_pct": 36.84
+      },
+      {
+        "start": 79.763,
+        "end": 85.898,
+        "notes": 32,
+        "attack_groups": 16,
+        "groups_per_second": 2.608,
+        "notes_per_second": 5.215,
+        "low": "A0",
+        "high": "D5",
+        "span_semitones": 53,
+        "median_pitch": 50.0,
+        "mean_velocity": 63.0,
+        "median_key_seconds": 0.359,
+        "multi_key_pct": 62.5
+      },
+      {
+        "start": 85.898,
+        "end": 92.034,
+        "notes": 32,
+        "attack_groups": 16,
+        "groups_per_second": 2.608,
+        "notes_per_second": 5.215,
+        "low": "D1",
+        "high": "G5",
+        "span_semitones": 53,
+        "median_pitch": 51.5,
+        "mean_velocity": 58.1,
+        "median_key_seconds": 0.353,
+        "multi_key_pct": 62.5
+      },
+      {
+        "start": 92.034,
+        "end": 98.17,
+        "notes": 31,
+        "attack_groups": 15,
+        "groups_per_second": 2.445,
+        "notes_per_second": 5.052,
+        "low": "A0",
+        "high": "F5",
+        "span_semitones": 56,
+        "median_pitch": 49,
+        "mean_velocity": 51.0,
+        "median_key_seconds": 0.38,
+        "multi_key_pct": 66.67
+      },
+      {
+        "start": 98.17,
+        "end": 104.305,
+        "notes": 17,
+        "attack_groups": 10,
+        "groups_per_second": 1.63,
+        "notes_per_second": 2.771,
+        "low": "G1",
+        "high": "E5",
+        "span_semitones": 45,
+        "median_pitch": 50,
+        "mean_velocity": 42.9,
+        "median_key_seconds": 0.448,
+        "multi_key_pct": 30.0
+      },
+      {
+        "start": 104.305,
+        "end": 110.441,
+        "notes": 16,
+        "attack_groups": 8,
+        "groups_per_second": 1.304,
+        "notes_per_second": 2.608,
+        "low": "A1",
+        "high": "G5",
+        "span_semitones": 46,
+        "median_pitch": 61.5,
+        "mean_velocity": 48.5,
+        "median_key_seconds": 2.473,
+        "multi_key_pct": 25.0
+      },
+      {
+        "start": 110.441,
+        "end": 116.576,
+        "notes": 9,
+        "attack_groups": 4,
+        "groups_per_second": 0.652,
+        "notes_per_second": 1.467,
+        "low": "D1",
+        "high": "D6",
+        "span_semitones": 60,
+        "median_pitch": 74,
+        "mean_velocity": 39.4,
+        "median_key_seconds": 8.867,
+        "multi_key_pct": 50.0
+      },
+      {
+        "start": 116.576,
+        "end": 122.712,
+        "notes": 0,
+        "attack_groups": 0,
+        "groups_per_second": 0.0,
+        "notes_per_second": 0.0
+      }
+    ],
+    "densest_window": {
+      "start": 61.356,
+      "end": 67.492,
+      "notes": 55,
+      "attack_groups": 35,
+      "groups_per_second": 5.704,
+      "notes_per_second": 8.964,
+      "low": "G1",
+      "high": "F6",
+      "span_semitones": 58,
+      "median_pitch": 50,
+      "mean_velocity": 80.1,
+      "median_key_seconds": 0.161,
+      "multi_key_pct": 28.57
+    },
+    "strongest_window": {
+      "start": 67.492,
+      "end": 73.627,
+      "notes": 55,
+      "attack_groups": 33,
+      "groups_per_second": 5.378,
+      "notes_per_second": 8.964,
+      "low": "A1",
+      "high": "G6",
+      "span_semitones": 58,
+      "median_pitch": 52,
+      "mean_velocity": 87.4,
+      "median_key_seconds": 0.201,
+      "multi_key_pct": 33.33
+    },
+    "softest_window": {
+      "start": 110.441,
+      "end": 116.576,
+      "notes": 9,
+      "attack_groups": 4,
+      "groups_per_second": 0.652,
+      "notes_per_second": 1.467,
+      "low": "D1",
+      "high": "D6",
+      "span_semitones": 60,
+      "median_pitch": 74,
+      "mean_velocity": 39.4,
+      "median_key_seconds": 8.867,
+      "multi_key_pct": 50.0
+    }
+  },
+  "ending": {
+    "last_attack_at": 113.8423,
+    "last_attack": [
+      "A5",
+      "D6"
+    ],
+    "held_keys": [
+      "D1",
+      "D2",
+      "A2",
+      "D3",
+      "F♯5",
+      "A5",
+      "D6"
+    ],
+    "chord": {
+      "root": "D",
+      "quality": "major",
+      "symbol": "D",
+      "bass": "D",
+      "voicing": "D",
+      "bass_chord_index": 0,
+      "pitch_classes": [
+        "D",
+        "F♯",
+        "A"
+      ],
+      "other_readings": []
+    },
+    "approach": "Dm–D",
+    "possible_picardy_third": true,
+    "span_semitones": 60,
+    "simultaneous_hold_seconds": 8.8457,
+    "release_tail_seconds": 8.8617
+  },
+  "interpretation": {
+    "time": "Seconds from first selected attack. PPQ is ticks per MIDI quarter. C4 is middle C.",
+    "measured": "Note and controller events, tempo, signatures, durations, velocities and pitches.",
+    "inferred": "Grouping, spelling, key, sonorities, outer lines, recurrence and expressive contrasts.",
+    "voice_model": "Extremes among depressed keys, not performer hand assignments.",
+    "sustain_model": "Binary CC64 per channel, clipped at same-pitch restrike. CC66 and CC67 are reported only.",
+    "harmony_model": "Exact pitch-class sets on attacks or held keys. Pedal tails excluded. Counts are observations.",
+    "form_model": "Equal-duration comparisons and interval-pattern returns. No automatic formal labels."
+  },
+  "character": {
+    "interpretation": "Mood and pianistic style are suggested by the playing. Passage boundaries are approximate.",
+    "closing_color": "brightening to a major tonic",
+    "styles": [
+      "mixed",
+      "melody with accompaniment",
+      "arpeggiated",
+      "interwoven voices"
+    ],
+    "emotional_arc": [
+      "wistful",
+      "pensive",
+      "urgent",
+      "relieved",
+      "relieved"
+    ],
+    "passages": [
+      {
+        "waltz_bars": 0,
+        "even_pulse": false,
+        "start": 0.0,
+        "end": 24.226,
+        "first_group": 0,
+        "past_last_group": 36,
+        "attack_count": 36,
+        "note_count": 68,
+        "entries_per_second": 1.534,
+        "median_gap": 0.4184,
+        "mean_velocity": 55.8,
+        "velocity_change": 10.5,
+        "single_pct": 77.78,
+        "chord_pct": 22.22,
+        "top_balance": 20.6,
+        "top_octaves": 0,
+        "low_octaves": 7,
+        "thirds": 0,
+        "sixths": 0,
+        "held_top_count": 0,
+        "held_top": null,
+        "held_bass_count": 7,
+        "held_bass": {
+          "pitch": "D2",
+          "at": 0.0,
+          "held_seconds": 2.847,
+          "intervening_groups": 3
+        },
+        "low": "F1",
+        "high": "G5",
+        "low_midi": 29,
+        "high_midi": 79,
+        "span": 50,
+        "median_top": 73.0,
+        "top_opening": [
+          "F5",
+          "E5",
+          "D5",
+          "A4",
+          "C5",
+          "D5",
+          "C5",
+          "B♭4"
+        ],
+        "top_closing": [
+          "E5",
+          "C♯5",
+          "A4",
+          "E5",
+          "C♯5",
+          "F5"
+        ],
+        "runs": {},
+        "alternation": null,
+        "step_pct": 37.14,
+        "wide_leap_pct": 5.71,
+        "joined_upper_pct": 97.14,
+        "detached_pct": 0.0,
+        "pedal_extended_pct": 89.71,
+        "soft_pedal_pct": 100.0,
+        "widest_chord": [
+          "A1",
+          "E2",
+          "A2",
+          "C♯3",
+          "E5"
+        ],
+        "widest_span": 43,
+        "chords": [
+          {
+            "index": 0,
+            "at": 0.0,
+            "source": "attack",
+            "root": "D",
+            "quality": "minor",
+            "symbol": "Dm",
+            "bass": "D",
+            "voicing": "Dm",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "D",
+              "F",
+              "A"
+            ],
+            "other_readings": []
+          },
+          {
+            "index": 5,
+            "at": 3.333,
+            "source": "attack",
+            "root": "B♭",
+            "quality": "major",
+            "symbol": "B♭",
+            "bass": "B♭",
+            "voicing": "B♭",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "B♭",
+              "D",
+              "F"
+            ],
+            "other_readings": []
+          },
+          {
+            "index": 10,
+            "at": 6.577,
+            "source": "attack",
+            "root": "G",
+            "quality": "minor",
+            "symbol": "Gm",
+            "bass": "G",
+            "voicing": "Gm",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "G",
+              "B♭",
+              "D"
+            ],
+            "other_readings": []
+          },
+          {
+            "index": 15,
+            "at": 9.734,
+            "source": "attack",
+            "root": "A",
+            "quality": "dominant seventh",
+            "symbol": "A7",
+            "bass": "A",
+            "voicing": "A7",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "A",
+              "C♯",
+              "E",
+              "G"
+            ],
+            "other_readings": []
+          }
+        ],
+        "broken_triads": 0,
+        "broken_example": null,
+        "low_entries": [
+          "D2",
+          "B♭1",
+          "G1",
+          "A1",
+          "D2",
+          "F1"
+        ],
+        "opening_bass_contour": "falling then rising",
+        "top_contour": "descending",
+        "top_initial_repeat": false,
+        "wide_steps": null,
+        "broken_contour": null,
+        "style": "mixed",
+        "mood": "wistful",
+        "cues": [
+          "single notes and groups of notes",
+          "gentle touch and space between entries"
+        ]
+      },
+      {
+        "waltz_bars": 0,
+        "even_pulse": true,
+        "start": 24.226,
+        "end": 50.6148,
+        "first_group": 36,
+        "past_last_group": 99,
+        "attack_count": 63,
+        "note_count": 101,
+        "entries_per_second": 2.389,
+        "median_gap": 0.3933,
+        "mean_velocity": 59.2,
+        "velocity_change": 15.4,
+        "single_pct": 39.68,
+        "chord_pct": 0.0,
+        "top_balance": 16.5,
+        "top_octaves": 0,
+        "low_octaves": 0,
+        "thirds": 0,
+        "sixths": 0,
+        "held_top_count": 8,
+        "held_top": {
+          "pitch": "F5",
+          "at": 26.576,
+          "held_seconds": 1.226,
+          "intervening_groups": 2
+        },
+        "held_bass_count": 0,
+        "held_bass": null,
+        "low": "F1",
+        "high": "G5",
+        "low_midi": 29,
+        "high_midi": 79,
+        "span": 50,
+        "median_top": 73.5,
+        "top_opening": [
+          "E5",
+          "D5",
+          "F5",
+          "E5",
+          "D5",
+          "A4",
+          "C5",
+          "D5"
+        ],
+        "top_closing": [
+          "A4",
+          "E5",
+          "C♯5",
+          "F5",
+          "E5",
+          "D5"
+        ],
+        "runs": {},
+        "alternation": null,
+        "step_pct": 41.03,
+        "wide_leap_pct": 5.13,
+        "joined_upper_pct": 97.44,
+        "detached_pct": 0.0,
+        "pedal_extended_pct": 86.14,
+        "soft_pedal_pct": 8.86,
+        "widest_chord": [
+          "A1",
+          "E5"
+        ],
+        "widest_span": 43,
+        "chords": [
+          {
+            "index": 36,
+            "at": 24.226,
+            "source": "held keys",
+            "root": "D",
+            "quality": "minor added ninth",
+            "symbol": "Dm(add9)",
+            "bass": "D",
+            "voicing": "Dm(add9)",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "D",
+              "E",
+              "F",
+              "A"
+            ],
+            "other_readings": []
+          },
+          {
+            "index": 37,
+            "at": 24.693,
+            "source": "held keys",
+            "root": "D",
+            "quality": "minor",
+            "symbol": "Dm",
+            "bass": "D",
+            "voicing": "Dm",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "D",
+              "F",
+              "A"
+            ],
+            "other_readings": []
+          }
+        ],
+        "broken_triads": 0,
+        "broken_example": null,
+        "low_entries": [
+          "D2",
+          "A2",
+          "D3",
+          "F3",
+          "D3",
+          "A2"
+        ],
+        "opening_bass_contour": "ascending",
+        "top_contour": "changing direction",
+        "top_initial_repeat": false,
+        "wide_steps": null,
+        "broken_contour": null,
+        "style": "melody with accompaniment",
+        "mood": "pensive",
+        "cues": [
+          "prominent upper notes held over lower movement",
+          "minor inflection and connected phrasing"
+        ]
+      },
+      {
+        "waltz_bars": 0,
+        "even_pulse": true,
+        "start": 50.6148,
+        "end": 72.4266,
+        "first_group": 99,
+        "past_last_group": 215,
+        "attack_count": 116,
+        "note_count": 188,
+        "entries_per_second": 5.328,
+        "median_gap": 0.1814,
+        "mean_velocity": 76.0,
+        "velocity_change": 24.6,
+        "single_pct": 68.97,
+        "chord_pct": 31.03,
+        "top_balance": 15.8,
+        "top_octaves": 36,
+        "low_octaves": 2,
+        "thirds": 0,
+        "sixths": 0,
+        "held_top_count": 14,
+        "held_top": {
+          "pitch": "B♭5",
+          "at": 51.903,
+          "held_seconds": 1.131,
+          "intervening_groups": 5
+        },
+        "held_bass_count": 0,
+        "held_bass": null,
+        "low": "F1",
+        "high": "G6",
+        "low_midi": 29,
+        "high_midi": 91,
+        "span": 62,
+        "median_top": 84,
+        "top_opening": [
+          "A2",
+          "D3",
+          "F3",
+          "B♭5",
+          "A5",
+          "G5",
+          "D6",
+          "B♭5"
+        ],
+        "top_closing": [
+          "C♯6",
+          "D6",
+          "E6",
+          "G6",
+          "C♯6",
+          "E6"
+        ],
+        "runs": {},
+        "alternation": null,
+        "step_pct": 42.11,
+        "wide_leap_pct": 10.53,
+        "joined_upper_pct": 92.11,
+        "detached_pct": 0.0,
+        "pedal_extended_pct": 88.3,
+        "soft_pedal_pct": 0.0,
+        "widest_chord": [
+          "F1",
+          "F5",
+          "F6"
+        ],
+        "widest_span": 60,
+        "chords": [],
+        "broken_triads": 7,
+        "broken_example": {
+          "at": 52.097,
+          "symbol": "Gm",
+          "notes": [
+            "D2",
+            "G2",
+            "B♭2",
+            "D3"
+          ]
+        },
+        "low_entries": [
+          "A2",
+          "D3",
+          "F3",
+          "G1",
+          "D2",
+          "G2"
+        ],
+        "opening_bass_contour": "arching",
+        "top_contour": "ascending",
+        "top_initial_repeat": false,
+        "wide_steps": null,
+        "broken_contour": "ascending",
+        "style": "arpeggiated",
+        "mood": "urgent",
+        "cues": [
+          "repeated broken triads",
+          "increasing force and quicker movement"
+        ]
+      },
+      {
+        "waltz_bars": 0,
+        "even_pulse": false,
+        "start": 72.4266,
+        "end": 90.5426,
+        "first_group": 215,
+        "past_last_group": 268,
+        "attack_count": 53,
+        "note_count": 95,
+        "entries_per_second": 2.931,
+        "median_gap": 0.3806,
+        "mean_velocity": 65.5,
+        "velocity_change": -12.3,
+        "single_pct": 52.83,
+        "chord_pct": 22.64,
+        "top_balance": 17.0,
+        "top_octaves": 12,
+        "low_octaves": 8,
+        "thirds": 0,
+        "sixths": 0,
+        "held_top_count": 6,
+        "held_top": {
+          "pitch": "A5",
+          "at": 74.001,
+          "held_seconds": 1.243,
+          "intervening_groups": 5
+        },
+        "held_bass_count": 0,
+        "held_bass": null,
+        "low": "A0",
+        "high": "C♯6",
+        "low_midi": 21,
+        "high_midi": 85,
+        "span": 64,
+        "median_top": 72.0,
+        "top_opening": [
+          "E2",
+          "A2",
+          "C♯3",
+          "E3",
+          "C♯3",
+          "C♯6",
+          "A5",
+          "A2"
+        ],
+        "top_closing": [
+          "E5",
+          "G5",
+          "C♯5",
+          "F5",
+          "E5",
+          "D5"
+        ],
+        "runs": {
+          "wide_steps": {
+            "at": 72.427,
+            "length": 4,
+            "start": "E2",
+            "end": "E3",
+            "direction": "ascending",
+            "seconds": 0.674
+          }
+        },
+        "alternation": null,
+        "step_pct": 38.71,
+        "wide_leap_pct": 12.9,
+        "joined_upper_pct": 96.77,
+        "detached_pct": 0.0,
+        "pedal_extended_pct": 90.53,
+        "soft_pedal_pct": 0.0,
+        "widest_chord": [
+          "B♭0",
+          "B♭1",
+          "D4",
+          "D5"
+        ],
+        "widest_span": 52,
+        "chords": [
+          {
+            "index": 231,
+            "at": 76.19,
+            "source": "held keys",
+            "root": "D",
+            "quality": "minor",
+            "symbol": "Dm",
+            "bass": "D",
+            "voicing": "Dm",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "D",
+              "F",
+              "A"
+            ],
+            "other_readings": []
+          },
+          {
+            "index": 239,
+            "at": 79.426,
+            "source": "held keys",
+            "root": "B♭",
+            "quality": "major",
+            "symbol": "B♭",
+            "bass": "B♭",
+            "voicing": "B♭",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "B♭",
+              "D",
+              "F"
+            ],
+            "other_readings": []
+          },
+          {
+            "index": 246,
+            "at": 82.189,
+            "source": "attack",
+            "root": "G",
+            "quality": "minor",
+            "symbol": "Gm",
+            "bass": "G",
+            "voicing": "Gm",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "G",
+              "B♭",
+              "D"
+            ],
+            "other_readings": []
+          },
+          {
+            "index": 255,
+            "at": 85.642,
+            "source": "held keys",
+            "root": "A",
+            "quality": "major",
+            "symbol": "A",
+            "bass": "A",
+            "voicing": "A",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "A",
+              "C♯",
+              "E"
+            ],
+            "other_readings": []
+          }
+        ],
+        "broken_triads": 2,
+        "broken_example": {
+          "at": 72.427,
+          "symbol": "A",
+          "notes": [
+            "E2",
+            "A2",
+            "C♯3",
+            "E3"
+          ]
+        },
+        "low_entries": [
+          "E2",
+          "A2",
+          "C♯3",
+          "E3",
+          "C♯3",
+          "A2"
+        ],
+        "opening_bass_contour": "ascending",
+        "top_contour": "ascending",
+        "top_initial_repeat": false,
+        "wide_steps": {
+          "at": 72.427,
+          "length": 4,
+          "start": "E2",
+          "end": "E3",
+          "direction": "ascending",
+          "seconds": 0.674
+        },
+        "broken_contour": "ascending",
+        "style": "melody with accompaniment",
+        "mood": "relieved",
+        "cues": [
+          "prominent upper notes held over lower movement",
+          "less weight and more space between entries"
+        ]
+      },
+      {
+        "waltz_bars": 0,
+        "even_pulse": false,
+        "start": 90.5426,
+        "end": 122.712,
+        "first_group": 268,
+        "past_last_group": 309,
+        "attack_count": 41,
+        "note_count": 82,
+        "entries_per_second": 1.717,
+        "median_gap": 0.4619,
+        "mean_velocity": 48.0,
+        "velocity_change": -7.1,
+        "single_pct": 51.22,
+        "chord_pct": 24.39,
+        "top_balance": 16.9,
+        "top_octaves": 6,
+        "low_octaves": 7,
+        "thirds": 0,
+        "sixths": 0,
+        "held_top_count": 4,
+        "held_top": {
+          "pitch": "A4",
+          "at": 91.306,
+          "held_seconds": 1.177,
+          "intervening_groups": 2
+        },
+        "held_bass_count": 3,
+        "held_bass": {
+          "pitch": "G1",
+          "at": 101.629,
+          "held_seconds": 3.254,
+          "intervening_groups": 3
+        },
+        "low": "A0",
+        "high": "D6",
+        "low_midi": 21,
+        "high_midi": 86,
+        "span": 65,
+        "median_top": 74,
+        "top_opening": [
+          "A4",
+          "C5",
+          "A4",
+          "C5",
+          "F5",
+          "E5",
+          "C5",
+          "E5"
+        ],
+        "top_closing": [
+          "C♯5",
+          "F5",
+          "E5",
+          "D5",
+          "F♯5",
+          "D6"
+        ],
+        "runs": {},
+        "alternation": null,
+        "step_pct": 30.0,
+        "wide_leap_pct": 16.67,
+        "joined_upper_pct": 83.33,
+        "detached_pct": 0.0,
+        "pedal_extended_pct": 89.02,
+        "soft_pedal_pct": 77.19,
+        "widest_chord": [
+          "A0",
+          "A1",
+          "E4",
+          "E5"
+        ],
+        "widest_span": 55,
+        "chords": [
+          {
+            "index": 270,
+            "at": 91.302,
+            "source": "attack",
+            "root": "F",
+            "quality": "major",
+            "symbol": "F",
+            "bass": "F",
+            "voicing": "F",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "F",
+              "A",
+              "C"
+            ],
+            "other_readings": []
+          },
+          {
+            "index": 294,
+            "at": 101.629,
+            "source": "attack",
+            "root": "G",
+            "quality": "minor",
+            "symbol": "Gm",
+            "bass": "G",
+            "voicing": "Gm",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "G",
+              "B♭",
+              "D"
+            ],
+            "other_readings": []
+          },
+          {
+            "index": 299,
+            "at": 105.439,
+            "source": "attack",
+            "root": "A",
+            "quality": "dominant seventh",
+            "symbol": "A7",
+            "bass": "A",
+            "voicing": "A7",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "A",
+              "C♯",
+              "E",
+              "G"
+            ],
+            "other_readings": []
+          },
+          {
+            "index": 304,
+            "at": 109.439,
+            "source": "attack",
+            "root": "D",
+            "quality": "minor",
+            "symbol": "Dm",
+            "bass": "D",
+            "voicing": "Dm",
+            "bass_chord_index": 0,
+            "pitch_classes": [
+              "D",
+              "F",
+              "A"
+            ],
+            "other_readings": []
+          }
+        ],
+        "broken_triads": 0,
+        "broken_example": null,
+        "low_entries": [
+          "D3",
+          "F3",
+          "F1",
+          "C2",
+          "F2",
+          "A2"
+        ],
+        "opening_bass_contour": "changing direction",
+        "top_contour": "changing direction",
+        "top_initial_repeat": false,
+        "wide_steps": null,
+        "broken_contour": null,
+        "style": "interwoven voices",
+        "mood": "relieved",
+        "cues": [
+          "alternating held notes above and below moving parts",
+          "less weight and more space between entries"
+        ]
+      }
+    ]
+  }
+}
