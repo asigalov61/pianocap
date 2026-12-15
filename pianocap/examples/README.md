@@ -1,12 +1,7 @@
-\# pianocap output examples
+# pianocap output examples
 
+***
 
-
-\*\*\*
-
-
-
-\### Project Los Angeles
-
-\### Tegridy Code 2026
+### Project Los Angeles
+### Tegridy Code 2026
 
