@@ -179,9 +179,9 @@ The included [MIDI.py version 6.7](https://peterbillam.gitlab.io/miditools/free/
 
 ### Attribution
 
-pianocap was passionately vibe-coded with OpenAI Astra 6.3 AI model
+* pianocap was passionately vibe-coded with OpenAI Astra 6.3 AI model
 
-Artwork was generated using OpenAI Astra 6.3 image AI model
+* Artwork was generated using OpenAI Astra 6.3 image AI model
 
 ***
 
