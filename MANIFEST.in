@@ -1,0 +1,4 @@
+include pianocap/README.md
+recursive-include pianocap/ *
+recursive-include pianocap/examples *
+recursive-include pianocap/artwork *

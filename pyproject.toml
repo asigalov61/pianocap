@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=84.0.0", "wheel", "build"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pianocap"
+version = "26.12.15"
+description = "Stand-alone, advanced, expressive solo piano performance MIDI captioner"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Alex Lev" }
+]
+maintainers = [
+  { name = "Alex Lev" }
+]
+
+dependencies = [
+  "tqdm"
+]
+
+keywords = [
+  "Piano Captioning",
+  "Piano Describer",
+  "pianocap",
+  "expressive piano",
+  "captions",
+  "piano",
+  "Epiano performance",
+  "MIDI",
+  "piano MIDI",
+  "MIDI captions",
+  "music information retrieval",
+  "MIR"
+]
+
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Education",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio",
+  "Topic :: Multimedia :: Sound/Audio :: MIDI",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Environment :: Console",
+  "Natural Language :: English",
+  "Typing :: Typed"
+]
+
+requires-python = ">=3.8"
+
+[project.readme]
+file = "pianocap/README.md"
+content-type = "text/markdown"
+
+[project.urls]
+Homepage = "https://github.com/asigalov61/pianocap"
+SoundCloud = "https://soundcloud.com/aleksandr-sigalov-61/"
+Documentation = "https://github.com/asigalov61/pianocap"
+Issues = "https://github.com/asigalov61/pianocap/issues"
+Discussions = "https://github.com/asigalov61/pianocap/discussions"
+Dataset = "https://huggingface.co/datasets/projectlosangeles/Discover-MIDI-Dataset"
