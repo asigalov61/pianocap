@@ -7,7 +7,11 @@
 
 ## Install and usage guide
 
-Use Python 3.10 or later with the included MIDI.py beside pianocap.py. There are no additional dependencies. These examples assume your working directory is the extracted folder.
+```sh
+!pip install -U pianocap
+```
+
+Alternativelly, you can use Python 3.10 or later with the included MIDI.py beside pianocap.py. There are no additional dependencies. Examples below assume your working directory is the extracted folder.
 
 ***
 
